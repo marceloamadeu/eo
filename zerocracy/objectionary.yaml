@@ -2,54 +2,29 @@
 - added: 8
   cycles: 1
   deleted: 8
-  error: undefined method '[]' for nil
+  error: 'GET https://api.github.com/repos/objectionary/sandbox: 403 - API rate limit
+    exceeded for 52.159.244.93. (But here''s the good news: Authenticated requests
+    get a higher rate limit. Check out the documentation for more details.) // See:
+    https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting'
   inserted: 8
-  seconds: 17.437726915
+  seconds: 77.9160837
   version: 0.42.1
   what: judges-summary
-  when: 2026-11-30 09:39:02.601679091 Z
+  when: 2026-11-30 23:14:57.060163595 Z
 - _id: 1
-  _time: 2026-11-30 09:39:02.570495904 Z
+  _time: 2026-11-30 23:14:57.049605637 Z
   _version: 0.10.2/0.42.1/
-  latest: 0
-  repository: 840332960
-  what: min-issue-was-found
-  where: github
+  since: 2026-11-02 23:14:57.049838182 Z
+  what: quantity-of-deliverables
+  when: 2026-11-30 23:14:57.049796835 Z
 - _id: 2
-  _time: 2026-11-30 09:39:02.573079102 Z
+  _time: 2026-11-30 23:14:57.055690127 Z
   _version: 0.10.2/0.42.1/
-  latest: 0
-  repository: 784310467
-  what: min-issue-was-found
-  where: github
+  since: 2026-11-02 23:14:57.055870384 Z
+  what: quality-of-service
+  when: 2026-11-30 23:14:57.055836801 Z
 - _id: 3
-  _time: 2026-11-30 09:39:02.575701663 Z
-  _version: 0.10.2/0.42.1/
-  latest: 0
-  repository: 501942888
-  what: min-issue-was-found
-  where: github
-- _id: 4
-  _time: 2026-11-30 09:39:02.578347488 Z
-  _version: 0.10.2/0.42.1/
-  latest: 0
-  repository: 671896902
-  what: min-issue-was-found
-  where: github
-- _id: 5
-  _time: 2026-11-30 09:39:02.586825845 Z
+  _time: 2026-11-30 23:14:57.059062335 Z
   _version: 0.10.2/0.42.1/
   what: dimensions-of-terrain
-  when: 2026-11-30 09:39:02.586934058 Z
-- _id: 6
-  _time: 2026-11-30 09:39:02.593807341 Z
-  _version: 0.10.2/0.42.1/
-  since: 2026-11-02 09:39:02.593912759 Z
-  what: quality-of-service
-  when: 2026-11-30 09:39:02.593888654 Z
-- _id: 7
-  _time: 2026-11-30 09:39:02.600488471 Z
-  _version: 0.10.2/0.42.1/
-  since: 2026-11-02 09:39:02.600654823 Z
-  what: quantity-of-deliverables
-  when: 2026-11-30 09:39:02.600611562 Z
+  when: 2026-11-30 23:14:57.059142675 Z
