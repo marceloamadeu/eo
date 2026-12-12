@@ -2,25 +2,29 @@
 - added: 8
   cycles: 1
   deleted: 8
+  error: 'GET https://api.github.com/repos/objectionary/proof: 403 - API rate limit
+    exceeded for 20.80.173.109. (But here''s the good news: Authenticated requests
+    get a higher rate limit. Check out the documentation for more details.) // See:
+    https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting'
   inserted: 8
-  seconds: 19.441751772
+  seconds: 72.787833852
   version: 0.42.1
   what: judges-summary
-  when: 2026-12-11 10:33:14.972795035 Z
+  when: 2026-12-12 04:02:23.224648273 Z
 - _id: 1
-  _time: 2026-12-11 10:33:14.961592694 Z
+  _time: 2026-12-12 04:02:23.195821976 Z
   _version: 0.10.2/0.42.1/
-  since: 2026-11-13 10:33:14.961707638 Z
+  since: 2026-11-14 04:02:23.196014987 Z
   what: quality-of-service
-  when: 2026-12-11 10:33:14.961688479 Z
+  when: 2026-12-12 04:02:23.195962518 Z
 - _id: 2
-  _time: 2026-12-11 10:33:14.970821381 Z
+  _time: 2026-12-12 04:02:23.217330600 Z
   _version: 0.10.2/0.42.1/
-  since: 2026-11-13 10:33:14.970924547 Z
+  since: 2026-11-14 04:02:23.217423961 Z
   what: quantity-of-deliverables
-  when: 2026-12-11 10:33:14.970910185 Z
+  when: 2026-12-12 04:02:23.217405944 Z
 - _id: 3
-  _time: 2026-12-11 10:33:14.972226088 Z
+  _time: 2026-12-12 04:02:23.220451617 Z
   _version: 0.10.2/0.42.1/
   what: dimensions-of-terrain
-  when: 2026-12-11 10:33:14.972271647 Z
+  when: 2026-12-12 04:02:23.220517717 Z
